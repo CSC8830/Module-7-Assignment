@@ -4,9 +4,9 @@
 
 First, you will need to open the Windows command prompt an install the required libraries using this command: pip install opencv-python numpy
 
-Then, open up my zipped Module 7 Assignment folder in my Google Classroom submission and copy paste every file in the zipped folder into your Documents folder in your computer.
+Then, open up my zipped Module 7 Assignment folder in my Google Classroom submission and copy paste every file in the zipped folder into your Documents folder in your computer. 
 
-Next, type the following command in the command prompt: python calibrate_stereo.py
+Next, use the command cd to go to your directory where the files are located, and type the following command in the command prompt: python calibrate_stereo.py
 
 Then, type the following command in the command prompt: python measure_stereo.py. When the first image pops up, click the top left corner of the TV in the image. Press Enter. Then when the second image pops up, click the top left corner of the TV in the image again. Press Enter. Then when the third image pops up, click the top left corner, the top right corner, and then the bottom right corner. Press Enter again.
 
